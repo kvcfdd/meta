@@ -2,15 +2,15 @@
   "id": 1213,
   "name": "安娜",
   "abbr": "安娜",
-  "title": "",
+  "title": "欲染血壑",
   "star": 5,
   "elem": "pyro",
-  "allegiance": "？？？",
+  "allegiance": "旧伊甸",
   "weapon": "rectifier",
   "birth": "-",
-  "desc": "？？？",
-  "cncv": "？？？",
-  "jpcv": "？？？",
+  "desc": "旧伊甸的老板，行于黑与白之间的灰色之人。",
+  "cncv": "徐晨",
+  "jpcv": "远藤绫",
   "baseAttr": {
     "hp": 12237.5,
     "atk": 375,
@@ -46,21 +46,21 @@
         "<h3>普攻·荆玫序曲·怒放</h3>",
         "处于<span style=\"color:#ffd12f;\">欲蕾</span>状态时，地面按下<span style=\"color:#ffd12f;\">普攻</span>施放<span style=\"color:#ffd12f;\">普攻·荆玫序曲·怒放</span>，造成<span style=\"color:#f0744e;\">热熔伤害</span>，施放时退出<span style=\"color:#ffd12f;\">欲蕾</span>状态。",
         "<h3>普攻·黯月轮舞</h3>",
-        "<span style=\"color:#ffd12f;\">赤月魅影</span>形态期间，<span style=\"color:#ffd12f;\">普攻·荆玫序曲</span>替换为<span style=\"color:#ffd12f;\">普攻·黯月轮舞</span>，连续短按或按住普攻，使用黯月进行最多4段的连续攻击，造成<span style=\"color:#f0744e;\">热熔伤害</span>。",
-        "<span style=\"color:#ffd12f;\">普攻·黯月轮舞第2段</span>后恰当时机按下<span style=\"color:#ffd12f;\">普攻</span>，将施放<span style=\"color:#ffd12f;\">普攻·黯月轮舞·开幕</span> ,之后按下<span style=\"color:#ffd12f;\">普攻</span>可施放<span style=\"color:#ffd12f;\">普攻·黯月轮舞第3段</span>，造成<span style=\"color:#f0744e;\">热熔伤害</span>。",
-        "<span style=\"color:#ffd12f;\">普攻·黯月轮舞第3段</span>后恰当时机按下<span style=\"color:#ffd12f;\">普攻</span>，将施放<span style=\"color:#ffd12f;\">普攻·黯月轮舞·终幕</span>，造成<span style=\"color:#f0744e;\">热熔伤害</span>。",
+        "<span style=\"color:#ffd12f;\">赤月魅影</span>形态期间，<span style=\"color:#ffd12f;\">普攻·荆玫序曲</span>替换为<span style=\"color:#ffd12f;\">普攻·黯月轮舞</span>，连续短按或按住<span style=\"color:#ffd12f;\">普攻</span>，使用黯月进行最多4段的连续攻击，造成<span style=\"color:#f0744e;\">热熔伤害</span>。",
+        "<span style=\"color:#ffd12f;\">普攻·黯月轮舞第2段</span>后恰当时机按下<span style=\"color:#ffd12f;\">普攻</span>，将施放<span style=\"color:#ffd12f;\">普攻·黯月轮舞·开幕</span>，之后按下<span style=\"color:#ffd12f;\">普攻</span>可施放<span style=\"color:#ffd12f;\">普攻·黯月轮舞第3段</span>，造成<span style=\"color:#f0744e;\">热熔伤害</span>。",
+        "<span style=\"color:#ffd12f;\">普攻·黯月轮舞第3段</span>后恰当时机按下<span style=\"color:#ffd12f;\">普攻</span>，将施放<span style=\"color:#ffd12f;\">普攻·黯月轮舞·终幕</span>，造成<span style=\"color:#f0744e;\">热熔伤害</span>，施放该技能时，一定时间内安娜免疫伤害和受击。",
         "<h3>空中攻击·瑰染银棘</h3>",
         "<span style=\"color:#ffd12f;\">瑰染银棘</span>形态期间，消耗耐力进行空中下落攻击，造成<span style=\"color:#f0744e;\">热熔伤害</span>。",
         "<h3>闪避反击·瑰染银棘</h3>",
-        "<span style=\"color:#ffd12f;\">瑰染银棘</span>形态期间，成功闪避后一定时间内按下<span style=\"color:#ffd12f;\">普攻</span> ，将会攻击目标，造成<span style=\"color:#f0744e;\">热熔伤害</span>。",
+        "<span style=\"color:#ffd12f;\">瑰染银棘</span>形态期间，成功闪避后一定时间内按下<span style=\"color:#ffd12f;\">普攻</span>，将会攻击目标，造成<span style=\"color:#f0744e;\">热熔伤害</span>。",
         "施放该技能后在一定时间内按下<span style=\"color:#ffd12f;\">普攻</span>，将会施放<span style=\"color:#ffd12f;\">普攻·荆玫序曲第3段</span>。",
         "<h3>空中攻击·赤月魅影</h3>",
         "<span style=\"color:#ffd12f;\">赤月魅影</span>形态期间，消耗耐力进行空中下落攻击，造成<span style=\"color:#f0744e;\">热熔伤害</span>。",
         "<h3>闪避反击·赤月魅影</h3>",
-        "<span style=\"color:#ffd12f;\">赤月魅影</span>形态期间，成功闪避后一定时间内按下<span style=\"color:#ffd12f;\">普攻</span> ，将会攻击目标，造成<span style=\"color:#f0744e;\">热熔伤害</span>。",
+        "<span style=\"color:#ffd12f;\">赤月魅影</span>形态期间，成功闪避后一定时间内按下<span style=\"color:#ffd12f;\">普攻</span>，将会攻击目标，造成<span style=\"color:#f0744e;\">热熔伤害</span>。",
         "施放该技能后：",
-        "·按下<span style=\"color:#ffd12f;\">普攻</span> ，将会施放<span style=\"color:#ffd12f;\">普攻·黯月轮舞第3段</span> ；",
-        "·若在恰当时机按下<span style=\"color:#ffd12f;\">普攻</span> ,将施放<span style=\"color:#ffd12f;\">普攻·黯月轮舞·开幕</span>。"
+        "·按下<span style=\"color:#ffd12f;\">普攻</span>，将会施放<span style=\"color:#ffd12f;\">普攻·黯月轮舞第3段</span>；",
+        "·若在恰当时机按下<span style=\"color:#ffd12f;\">普攻</span>，将施放<span style=\"color:#ffd12f;\">普攻·黯月轮舞·开幕</span>。"
       ],
       "tables": [
         {
@@ -323,10 +323,10 @@
       "id": 121302,
       "name": "共鸣技能: 妄欲如玫",
       "desc": [
-        "<span style=\"color:#ffd12f;\">瑰染银棘</span>形态期间，使用荆玫攻击范围内的目标，造成<span style=\"color:#f0744e;\">热熔伤害</span>，施放该技能时，进入<span style=\"color:#ffd12f;\">欲蕾</span>状态，按下<span style=\"color:#ffd12f;\">普攻</span>，将会施放<span style=\"color:#ffd12f;\">普攻·荆玫序曲·怒放</span>。",
+        "<span style=\"color:#ffd12f;\">瑰染银棘</span>形态期间，使用荆玫攻击范围内的目标，造成<span style=\"color:#f0744e;\">热熔伤害</span>，停滞范围内的目标，施放该技能时，进入<span style=\"color:#ffd12f;\">欲蕾</span>状态，按下<span style=\"color:#ffd12f;\">普攻</span>，将会施放<span style=\"color:#ffd12f;\">普攻·荆玫序曲·怒放</span>。",
         "<h3>共鸣技能·妄欲·荆牢</h3>",
         "<span style=\"color:#ffd12f;\">赤月魅影</span>形态期间，<span style=\"color:#ffd12f;\">共鸣技能·妄欲如玫</span>替换为<span style=\"color:#ffd12f;\">共鸣技能·妄欲·荆牢</span>：",
-        "使用黯月攻击范围内的目标，造成<span style=\"color:#f0744e;\">热熔伤害</span>，施放该技能后一定时间内按下<span style=\"color:#ffd12f;\">普攻</span>，将会施放<span style=\"color:#ffd12f;\">普攻·黯月轮舞第2段</span>。"
+        "使用黯月攻击范围内的目标，造成<span style=\"color:#f0744e;\">热熔伤害</span>，停滞并牵引范围内的目标，施放该技能后一定时间内按下<span style=\"color:#ffd12f;\">普攻</span>，将会施放<span style=\"color:#ffd12f;\">普攻·黯月轮舞第2段</span>。"
       ],
       "tables": [
         {
@@ -470,58 +470,93 @@
       "id": 121307,
       "name": "共鸣回路: 血月哀歌",
       "desc": [
+        "<h3>恒谐响应·裁妄作蕊</h3>",
+        "处于<span style=\"color:#ffd12f;\">共鸣模态·恒谐</span>时可生效，安娜对处于<span style=\"color:#ffd12f;\">【恒谐·干涉】</span>状态的目标造成<span style=\"color:#f0744e;\">热熔伤害</span>，此次伤害为<span style=\"color:#ffd12f;\">【<u>恒谐伤害</u>】</span>，该伤害无视目标防御。",
+        "<h3>震谐响应·裁妄作蕊</h3>",
+        "处于<span style=\"color:#ffd12f;\">共鸣模态·震谐</span>时可生效，安娜对范围内处于<span style=\"color:#ffd12f;\">【震谐·干涉】</span>状态的目标造成<span style=\"color:#f0744e;\">热熔伤害</span>，此次伤害为震谐伤害。",
         "<h3>嗜血</h3>",
         "<span style=\"color:#ffd12f;\">嗜血</span>上限100层。",
-        "·施放<span style=\"color:#ffd12f;\">普攻·黯月轮舞第4段</span>时消耗<span style=\"color:#ffd12f;\">嗜血</span>，施放延奏技能时使下一位登场角色获得<span style=\"color:#ffd12f;\">浴血</span>，提升伤害加成和谐度破坏增幅。",
+        "·施放<span style=\"color:#ffd12f;\">普攻·黯月轮舞第4段</span>时消耗<span style=\"color:#ffd12f;\">嗜血</span>，首次施放延奏技能后，使下一位登场角色获得<span style=\"color:#ffd12f;\">浴血</span>，提升伤害加成和谐度破坏增幅。",
         "·施放<span style=\"color:#ffd12f;\">普攻·黯月轮舞·终幕</span>时不会消耗<span style=\"color:#ffd12f;\">嗜血</span>，可将全部<span style=\"color:#ffd12f;\">嗜血</span>层数用于提升<span style=\"color:#ffd12f;\">共鸣技能·妄欲·月蚀</span>的伤害加成。",
         "安娜可通过以下方式获得<span style=\"color:#ffd12f;\">嗜血</span>：",
-        "·施放<span style=\"color:#ffd12f;\">共鸣解放</span>时，获得40层<span style=\"color:#ffd12f;\">嗜血</span>。",
-        "·处于<span style=\"color:#ffd12f;\">共鸣模态·恒谐</span>，附近队伍中角色响应<span style=\"color:#ffd12f;\">【恒谐·干涉】</span>时，获得2层<span style=\"color:#ffd12f;\">嗜血</span>，该效果每名角色每1秒仅可触发1次。",
-        "·处于<span style=\"color:#ffd12f;\">共鸣模态·震谐</span>，队伍中角色响应<span style=\"color:#ffd12f;\">【震谐·干涉】</span>时，获得10层<span style=\"color:#ffd12f;\">嗜血</span>，该效果每名角色每8秒仅可触发1次。",
-        "·施放<span style=\"color:#ffd12f;\">普攻·黯月轮舞第4段</span>时，消耗至多40层<span style=\"color:#ffd12f;\">嗜血</span>，之后8秒内，若施放延奏技能，下一位登场角色将获得<span style=\"color:#ffd12f;\">浴血</span>，每层消耗的<span style=\"color:#ffd12f;\">嗜血</span>使其造成的伤害加成提升1%，最多提升40%，持续14秒，若切换至其他角色则<span style=\"color:#ffd12f;\">浴血</span>效果提前结束。",
+        "·施放<span style=\"color:#ffd12f;\">共鸣解放·吻以月色</span>时，获得40层<span style=\"color:#ffd12f;\">嗜血</span>。",
+        "·处于<span style=\"color:#ffd12f;\">共鸣模态·恒谐</span>，附近队伍中角色响应<span style=\"color:#ffd12f;\">【恒谐·干涉】</span>后，获得2层<span style=\"color:#ffd12f;\">嗜血</span>，该效果每名角色每1秒仅可触发1次。",
+        "·处于<span style=\"color:#ffd12f;\">共鸣模态·震谐</span>，队伍中角色响应<span style=\"color:#ffd12f;\">【震谐·干涉】</span>后，获得10层<span style=\"color:#ffd12f;\">嗜血</span>，该效果每名角色每8秒仅可触发1次。",
+        "·施放<span style=\"color:#ffd12f;\">普攻·黯月轮舞第4段</span>时，消耗至多40层<span style=\"color:#ffd12f;\">嗜血</span>，之后8秒内，首次施放延奏技能后，下一位登场角色将获得<span style=\"color:#ffd12f;\">浴血</span>，每层消耗的<span style=\"color:#ffd12f;\">嗜血</span>使其造成的伤害加成提升1%，最多提升40%，持续16秒，若切换至其他角色则<span style=\"color:#ffd12f;\">浴血</span>效果提前结束。",
         "·安娜处于<span style=\"color:#ffd12f;\">共鸣模态·恒谐</span>时，拥有<span style=\"color:#ffd12f;\">浴血</span>的角色在<span style=\"color:#ffd12f;\">浴血</span>持续期间首次附加<span style=\"color:#ffd12f;\">【恒谐·偏移】</span>后，若该角色偏谐值累积效率超过100%，每超过10%的偏谐值累积效率使该角色谐度破坏增幅提升8点，上限40点，持续30秒；",
         "·安娜处于<span style=\"color:#ffd12f;\">共鸣模态·震谐</span>时，拥有<span style=\"color:#ffd12f;\">浴血</span>的角色在<span style=\"color:#ffd12f;\">浴血</span>持续期间首次附加<span style=\"color:#ffd12f;\">【震谐·偏移】</span>后，若该角色偏谐值累积效率超过100%，每超过10%的偏谐值累积效率使该角色谐度破坏增幅提升8点，上限40点，持续30秒；",
         "<span style=\"color:#ffd12f;\">浴血</span>持续期间，安娜切换模态后，该角色无法获得谐度破坏增幅提升效果。",
         "·施放<span style=\"color:#ffd12f;\">共鸣技能·妄欲·月蚀</span>时，消耗至多100层<span style=\"color:#ffd12f;\">嗜血</span>，每层消耗的<span style=\"color:#ffd12f;\">嗜血</span>使该技能造成的伤害加成提升2%，施放该技能后移除此效果。",
         "<h3>瑰染银棘</h3>",
-        "安娜初始处于<span style=\"color:#ffd12f;\">瑰染银棘</span>形态，<span style=\"color:#ffd12f;\">瑰染银棘</span>形态期间，可通过特定技能回复<span style=\"color:#ffd12f;\">【<u>欲壑</u>】</span>。",
+        "安娜初始处于<span style=\"color:#ffd12f;\">瑰染银棘</span>形态，<span style=\"color:#ffd12f;\">瑰染银棘</span>形态期间，可通过特定技能获得<span style=\"color:#ffd12f;\">【<u>欲壑</u>】</span>。",
         "<h3>共鸣技能·繁欲烬身</h3>",
-        "<span style=\"color:#ffd12f;\">【<u>欲壑</u>】</span>满100点且处于<span style=\"color:#ffd12f;\">瑰染银棘</span>形态期间，解锁<span style=\"color:#ffd12f;\">共鸣技能·繁欲烬身</span>，短按<span style=\"color:#ffd12f;\">共鸣技能</span>，造成<span style=\"color:#f0744e;\">热熔伤害</span>。",
+        "<span style=\"color:#ffd12f;\">【<u>欲壑</u>】</span>满100点且处于<span style=\"color:#ffd12f;\">瑰染银棘</span>形态期间，<span style=\"color:#ffd12f;\">共鸣技能·妄欲如玫</span>替换为<span style=\"color:#ffd12f;\">共鸣技能·繁欲烬身</span>，短按<span style=\"color:#ffd12f;\">共鸣技能</span>，造成<span style=\"color:#f0744e;\">热熔伤害</span>。",
         "·施放该技能时，退出<span style=\"color:#ffd12f;\">欲蕾</span>状态。",
+        "·施放该技能时，停滞周围的目标。",
         "·施放该技能时，一定时间内安娜免疫伤害和受击。",
         "·施放该技能时，清空<span style=\"color:#ffd12f;\">【<u>血狂</u>】</span>。",
         "·施放该技能期间，安娜无法移动、冲刺、跳跃、闪避或施放<span style=\"color:#ffd12f;\">常态攻击</span>、<span style=\"color:#ffd12f;\">共鸣技能</span>、<span style=\"color:#ffd12f;\">共鸣解放</span>，且期间不能切换角色。",
         "·施放该技能后，进入<span style=\"color:#ffd12f;\">赤月魅影</span>形态。",
         "<h3>赤月魅影</h3>",
-        "安娜施放<span style=\"color:#ffd12f;\">共鸣技能·繁欲烬身</span>后，进入<span style=\"color:#ffd12f;\">赤月魅影</span>形态，<span style=\"color:#ffd12f;\">赤月魅影</span>形态下，解锁全新的战斗形态，可通过<span style=\"color:#ffd12f;\">普攻·黯月轮舞第1段</span>、<span style=\"color:#ffd12f;\">普攻·黯月轮舞第2段</span>、<span style=\"color:#ffd12f;\">普攻·黯月轮舞第3段</span>、<span style=\"color:#ffd12f;\">普攻·黯月轮舞第4段</span>、<span style=\"color:#ffd12f;\">普攻·黯月轮舞·终幕</span>、<span style=\"color:#ffd12f;\">闪避反击·赤月魅影</span>和<span style=\"color:#ffd12f;\">共鸣技能·妄欲·荆牢</span>将<span style=\"color:#ffd12f;\">【<u>欲壑</u>】</span>转化为<span style=\"color:#ffd12f;\">【<u>血狂</u>】</span>。",
-        "施放<span style=\"color:#ffd12f;\">变奏技能</span>时，将会退出<span style=\"color:#ffd12f;\">赤月魅影</span>形态。",
-        "长按<span style=\"color:#ffd12f;\">共鸣解放</span>，将会退出<span style=\"color:#ffd12f;\">赤月魅影</span>形态，并施放<span style=\"color:#ffd12f;\">普攻·荆玫序曲·怒放</span>。",
+        "安娜施放<span style=\"color:#ffd12f;\">共鸣技能·繁欲烬身</span>后，进入<span style=\"color:#ffd12f;\">赤月魅影</span>形态。<span style=\"color:#ffd12f;\">赤月魅影</span>形态期间，解锁全新的战斗形态。",
+        "施放<span style=\"color:#ffd12f;\">变奏技能·荆玫血刑</span>时，将会退出<span style=\"color:#ffd12f;\">赤月魅影</span>形态。",
+        "长按<span style=\"color:#ffd12f;\">共鸣解放</span>，将会退出<span style=\"color:#ffd12f;\">赤月魅影</span>形态，清空<span style=\"color:#ffd12f;\">【<u>欲壑</u>】</span>和<span style=\"color:#ffd12f;\">【<u>血狂</u>】</span>，并施放<span style=\"color:#ffd12f;\">普攻·荆玫序曲·怒放</span>。",
         "<h3>共鸣技能·妄欲·月蚀</h3>",
-        "处于<span style=\"color:#ffd12f;\">赤月魅影</span>形态下，<span style=\"color:#ffd12f;\">【<u>血狂</u>】</span>满100点时，若该技能不处于冷却，短按共鸣技能，消耗全部<span style=\"color:#ffd12f;\">【<u>血狂</u>】</span>，造成<span style=\"color:#f0744e;\">热熔伤害</span>，此次伤害视为<span style=\"color:#ffd12f;\">普攻伤害</span>。",
+        "处于<span style=\"color:#ffd12f;\">赤月魅影</span>形态期间，<span style=\"color:#ffd12f;\">【<u>血狂</u>】</span>满100点时，若该技能不处于冷却，<span style=\"color:#ffd12f;\">共鸣技能·妄欲·荆牢</span>替换为<span style=\"color:#ffd12f;\">共鸣技能·妄欲·月蚀</span>，短按共鸣技能，消耗全部<span style=\"color:#ffd12f;\">【<u>血狂</u>】</span>，造成<span style=\"color:#f0744e;\">热熔伤害</span>，此次伤害视为<span style=\"color:#ffd12f;\">普攻伤害</span>。",
         "·施放该技能时，一定时间内安娜免疫伤害和受击。",
         "·施放该技能期间，安娜无法移动、冲刺、跳跃、闪避或施放<span style=\"color:#ffd12f;\">常态攻击</span>、<span style=\"color:#ffd12f;\">共鸣技能</span>、<span style=\"color:#ffd12f;\">共鸣解放</span>，且期间不能切换角色。",
         "<h3>共鸣技能·妄欲·永夜</h3>",
-        "处于<span style=\"color:#ffd12f;\">赤月魅影</span>形态下，<span style=\"color:#ffd12f;\">【<u>血狂</u>】</span>满100点时，若<span style=\"color:#ffd12f;\">共鸣技能·妄欲·月蚀</span>处于冷却，短按共鸣技能，消耗全部<span style=\"color:#ffd12f;\">【<u>血狂</u>】</span>，造成<span style=\"color:#f0744e;\">热熔伤害</span>，此次伤害视为<span style=\"color:#ffd12f;\">普攻伤害</span>。",
+        "处于<span style=\"color:#ffd12f;\">赤月魅影</span>形态期间，<span style=\"color:#ffd12f;\">【<u>血狂</u>】</span>满100点时，若<span style=\"color:#ffd12f;\">共鸣技能·妄欲·月蚀</span>处于冷却，<span style=\"color:#ffd12f;\">共鸣技能·妄欲·荆牢</span>替换为<span style=\"color:#ffd12f;\">共鸣技能·妄欲·永夜</span>，短按共鸣技能，消耗全部<span style=\"color:#ffd12f;\">【<u>血狂</u>】</span>，造成<span style=\"color:#f0744e;\">热熔伤害</span>，此次伤害视为<span style=\"color:#ffd12f;\">普攻伤害</span>。",
         "·施放该技能时，一定时间内安娜免疫伤害和受击。",
         "·施放该技能期间，安娜无法移动、冲刺、跳跃、闪避或施放<span style=\"color:#ffd12f;\">常态攻击</span>、<span style=\"color:#ffd12f;\">共鸣技能</span>、<span style=\"color:#ffd12f;\">共鸣解放</span>，且期间不能切换角色。",
         "<h3>共鸣模态</h3>",
         "安娜可在<span style=\"color:#ffd12f;\">共鸣模态·恒谐</span>状态和<span style=\"color:#ffd12f;\">共鸣模态·震谐</span>状态间切换：",
-        "·处于<span style=\"color:#ffd12f;\">共鸣模态·恒谐</span>时，<span style=\"color:#ffd12f;\">变奏技能</span>、<span style=\"color:#ffd12f;\">普攻·黯月轮舞第3段</span>、<span style=\"color:#ffd12f;\">普攻·黯月轮舞第4段</span>、<span style=\"color:#ffd12f;\">共鸣技能·繁欲烬身</span>、<span style=\"color:#ffd12f;\">共鸣技能·妄欲·荆牢</span>、<span style=\"color:#ffd12f;\">共鸣技能·妄欲·月蚀</span>、<span style=\"color:#ffd12f;\">共鸣技能·妄欲·永夜</span>、<span style=\"color:#ffd12f;\">共鸣解放</span>造成伤害时，为目标附加<span style=\"color:#ffd12f;\">【恒谐·偏移】</span>，持续25秒。",
-        "·处于<span style=\"color:#ffd12f;\">共鸣模态·震谐</span>时，<span style=\"color:#ffd12f;\">变奏技能</span>、<span style=\"color:#ffd12f;\">普攻·黯月轮舞第3段</span>、<span style=\"color:#ffd12f;\">普攻·黯月轮舞第4段</span>、<span style=\"color:#ffd12f;\">共鸣技能·繁欲烬身</span>、<span style=\"color:#ffd12f;\">共鸣技能·妄欲·荆牢</span>、<span style=\"color:#ffd12f;\">共鸣技能·妄欲·月蚀</span>、<span style=\"color:#ffd12f;\">共鸣技能·妄欲·永夜</span>、<span style=\"color:#ffd12f;\">共鸣解放</span>造成伤害时，为目标附加<span style=\"color:#ffd12f;\">【震谐·偏移】</span>，持续25秒。",
-        "<h3>恒谐响应·裁妄作蕊</h3>",
-        "安娜对处于<span style=\"color:#ffd12f;\">【恒谐·干涉】</span>状态的目标造成<span style=\"color:#f0744e;\">热熔伤害</span>，并移除1层<span style=\"color:#ffd12f;\">【恒谐·干涉】</span>，此次伤害为<span style=\"color:#ffd12f;\">【<u>恒谐伤害</u>】</span>。",
-        "<h3>震谐响应·裁妄作蕊</h3>",
-        "安娜对处于<span style=\"color:#ffd12f;\">【震谐·干涉】</span>状态的目标造成<span style=\"color:#f0744e;\">热熔伤害</span>，此次伤害为震谐伤害。",
+        "·处于<span style=\"color:#ffd12f;\">共鸣模态·恒谐</span>时，<span style=\"color:#ffd12f;\">变奏技能·荆玫血刑</span>、<span style=\"color:#ffd12f;\">普攻·黯月轮舞第3段</span>、<span style=\"color:#ffd12f;\">普攻·黯月轮舞第4段</span>、<span style=\"color:#ffd12f;\">共鸣技能·繁欲烬身</span>、<span style=\"color:#ffd12f;\">共鸣技能·妄欲·荆牢</span>、<span style=\"color:#ffd12f;\">共鸣技能·妄欲·月蚀</span>、<span style=\"color:#ffd12f;\">共鸣技能·妄欲·永夜</span>、<span style=\"color:#ffd12f;\">共鸣解放·吻以月色</span>造成伤害时，为目标附加<span style=\"color:#ffd12f;\">【恒谐·偏移】</span>，持续25秒。",
+        "·处于<span style=\"color:#ffd12f;\">共鸣模态·震谐</span>时，<span style=\"color:#ffd12f;\">变奏技能·荆玫血刑</span>、<span style=\"color:#ffd12f;\">普攻·黯月轮舞第3段</span>、<span style=\"color:#ffd12f;\">普攻·黯月轮舞第4段</span>、<span style=\"color:#ffd12f;\">共鸣技能·繁欲烬身</span>、<span style=\"color:#ffd12f;\">共鸣技能·妄欲·荆牢</span>、<span style=\"color:#ffd12f;\">共鸣技能·妄欲·月蚀</span>、<span style=\"color:#ffd12f;\">共鸣技能·妄欲·永夜</span>、<span style=\"color:#ffd12f;\">共鸣解放·吻以月色</span>造成伤害时，为目标附加<span style=\"color:#ffd12f;\">【震谐·偏移】</span>，持续25秒。",
         "<h3>欲壑</h3>",
         "<span style=\"color:#ffd12f;\">【欲壑】</span>上限100点。",
-        "·施放<span style=\"color:#ffd12f;\">变奏技能</span>时，获得70点<span style=\"color:#ffd12f;\">【欲壑】</span>。",
+        "·施放<span style=\"color:#ffd12f;\">变奏技能·荆玫血刑</span>时，获得70点<span style=\"color:#ffd12f;\">【欲壑】</span>。",
         "·施放<span style=\"color:#ffd12f;\">共鸣技能·妄欲如玫</span>时，获得30点<span style=\"color:#ffd12f;\">【欲壑】</span>。",
-        "·<span style=\"color:#ffd12f;\">普攻·荆玫序曲</span>、<span style=\"color:#ffd12f;\">闪避反击·荆玫序曲</span>、<span style=\"color:#ffd12f;\">普攻·黯月轮舞·开幕</span>命中目标时，获得<span style=\"color:#ffd12f;\">【欲壑】</span>。",
+        "·<span style=\"color:#ffd12f;\">普攻·荆玫序曲</span>、<span style=\"color:#ffd12f;\">闪避反击·瑰染银棘</span>、<span style=\"color:#ffd12f;\">普攻·黯月轮舞·开幕</span>命中目标时，获得<span style=\"color:#ffd12f;\">【欲壑】</span>。",
         "<h3>血狂</h3>",
         "<span style=\"color:#ffd12f;\">【血狂】</span>上限100点。",
         "施放<span style=\"color:#ffd12f;\">共鸣技能·妄欲·荆牢</span>时，或<span style=\"color:#ffd12f;\">普攻·黯月轮舞第1段</span>、<span style=\"color:#ffd12f;\">普攻·黯月轮舞第2段</span>、<span style=\"color:#ffd12f;\">普攻·黯月轮舞第3段</span>、<span style=\"color:#ffd12f;\">普攻·黯月轮舞第4段</span>、<span style=\"color:#ffd12f;\">普攻·黯月轮舞·终幕</span>、<span style=\"color:#ffd12f;\">闪避反击·赤月魅影</span>命中目标时，会将<span style=\"color:#ffd12f;\">【<u>欲壑</u>】</span>转化为<span style=\"color:#ffd12f;\">【血狂】</span>。<span style=\"color:#ffd12f;\">【<u>欲壑</u>】</span>为0点时，仅会获得少量<span style=\"color:#ffd12f;\">【血狂】</span>。"
       ],
       "tables": [
+        {
+          "name": "恒谐响应·裁妄作蕊伤害",
+          "unit": "偏谐系数",
+          "isSame": false,
+          "values": [
+            "100.00%",
+            "108.20%",
+            "116.40%",
+            "127.88%",
+            "136.08%",
+            "145.51%",
+            "158.63%",
+            "171.75%",
+            "184.87%",
+            "198.81%"
+          ]
+        },
+        {
+          "name": "震谐响应·裁妄作蕊伤害",
+          "unit": "偏谐系数",
+          "isSame": false,
+          "values": [
+            "1136.23%",
+            "1229.41%",
+            "1322.58%",
+            "1453.02%",
+            "1546.19%",
+            "1653.33%",
+            "1802.41%",
+            "1951.48%",
+            "2100.55%",
+            "2258.94%"
+          ]
+        },
         {
           "name": "共鸣技能·繁欲烬身伤害",
           "unit": "",
@@ -544,16 +579,16 @@
           "unit": "",
           "isSame": false,
           "values": [
-            "32.00%*4 + 42.67%*3 + 384.00%",
-            "34.63%*4 + 46.17%*3 + 415.49%",
-            "37.25%*4 + 49.67%*3 + 446.98%",
-            "40.93%*4 + 54.57%*3 + 491.06%",
-            "43.55%*4 + 58.07%*3 + 522.55%",
-            "46.57%*4 + 62.09%*3 + 558.76%",
-            "50.77%*4 + 67.69%*3 + 609.14%",
-            "54.96%*4 + 73.28%*3 + 659.52%",
-            "59.16%*4 + 78.88%*3 + 709.91%",
-            "63.62%*4 + 84.83%*3 + 763.44%"
+            "32.00%*4 + 32.00%*4 + 384.00%",
+            "34.63%*4 + 34.63%*4 + 415.49%",
+            "37.25%*4 + 37.25%*4 + 446.98%",
+            "40.93%*4 + 40.93%*4 + 491.06%",
+            "43.55%*4 + 43.55%*4 + 522.55%",
+            "46.57%*4 + 46.57%*4 + 558.76%",
+            "50.77%*4 + 50.77%*4 + 609.14%",
+            "54.96%*4 + 54.96%*4 + 659.52%",
+            "59.16%*4 + 59.16%*4 + 709.91%",
+            "63.62%*4 + 63.62%*4 + 763.44%"
           ]
         },
         {
@@ -561,50 +596,16 @@
           "unit": "",
           "isSame": false,
           "values": [
-            "8.00%*4 + 10.67%*3 + 96.00%",
-            "8.66%*4 + 11.55%*3 + 103.88%",
-            "9.32%*4 + 12.42%*3 + 111.75%",
-            "10.24%*4 + 13.65%*3 + 122.77%",
-            "10.89%*4 + 14.52%*3 + 130.64%",
-            "11.65%*4 + 15.53%*3 + 139.69%",
-            "12.70%*4 + 16.93%*3 + 152.29%",
-            "13.74%*4 + 18.32%*3 + 164.88%",
-            "14.79%*4 + 19.72%*3 + 177.48%",
-            "15.91%*4 + 21.21%*3 + 190.86%"
-          ]
-        },
-        {
-          "name": "震谐响应·裁妄作蕊伤害",
-          "unit": "偏谐系数",
-          "isSame": false,
-          "values": [
-            "1136.23%",
-            "1229.41%",
-            "1322.58%",
-            "1453.02%",
-            "1546.19%",
-            "1653.33%",
-            "1802.41%",
-            "1951.48%",
-            "2100.55%",
-            "2258.94%"
-          ]
-        },
-        {
-          "name": "恒谐响应·裁妄作蕊伤害",
-          "unit": "偏谐系数",
-          "isSame": false,
-          "values": [
-            "100.00%",
-            "108.20%",
-            "116.40%",
-            "127.88%",
-            "136.08%",
-            "145.51%",
-            "158.63%",
-            "171.75%",
-            "184.87%",
-            "198.81%"
+            "8.00%*4 + 8.00%*4 + 96.00%",
+            "8.66%*4 + 8.66%*4 + 103.88%",
+            "9.32%*4 + 9.32%*4 + 111.75%",
+            "10.24%*4 + 10.24%*4 + 122.77%",
+            "10.89%*4 + 10.89%*4 + 130.64%",
+            "11.65%*4 + 11.65%*4 + 139.69%",
+            "12.70%*4 + 12.70%*4 + 152.29%",
+            "13.74%*4 + 13.74%*4 + 164.88%",
+            "14.79%*4 + 14.79%*4 + 177.48%",
+            "15.91%*4 + 15.91%*4 + 190.86%"
           ]
         },
         {
@@ -630,9 +631,9 @@
     "2": {
       "name": "新月有蚀",
       "desc": [
-        "每通过<span style=\"color:#ffd12f;\">普攻·黯月轮舞第4段</span>消耗1层<span style=\"color:#ffd12f;\"><u>嗜血</u></span>，<span style=\"color:#ffd12f;\">浴血</span>状态下的角色根据安娜的<span style=\"color:#ffd12f;\">共鸣模态</span>获得以下效果：",
-        "处于<span style=\"color:#ffd12f;\">共鸣模态·震谐</span>时，获得的伤害加成额外提升1%，最多额外提升40%，安娜切换模态时，该效果提前结束；",
-        "处于<span style=\"color:#ffd12f;\">共鸣模态·恒谐</span>时，在<span style=\"color:#ffd12f;\">浴血</span>持续期间首次附加<span style=\"color:#ffd12f;\">【恒谐·偏移】</span>后，若该角色偏谐值累积效率超过100%，每超过10%的偏谐值累积效率使该角色谐度破坏增幅额外提升8点，最多额外提升40点，安娜切换模态时，该效果提前结束。"
+        "<span style=\"color:#ffd12f;\">浴血</span>状态下的角色根据安娜的<span style=\"color:#ffd12f;\">共鸣模态</span>额外获得以下效果：",
+        "处于<span style=\"color:#ffd12f;\">共鸣模态·恒谐</span>时，在<span style=\"color:#ffd12f;\">浴血</span>持续期间首次附加<span style=\"color:#ffd12f;\">【恒谐·偏移】</span>后，若该角色偏谐值累积效率超过100%，每超过10%的偏谐值累积效率使该角色谐度破坏增幅额外提升12点，最多额外提升60点，持续30秒。<span style=\"color:#ffd12f;\">浴血</span>持续期间，安娜切换模态后，该角色无法获得谐度破坏增幅提升效果。",
+        "处于<span style=\"color:#ffd12f;\">共鸣模态·震谐</span>时，安娜每通过<span style=\"color:#ffd12f;\">普攻·黯月轮舞第4段</span>消耗1层<span style=\"color:#ffd12f;\"><u>嗜血</u></span>，<span style=\"color:#ffd12f;\">浴血</span>状态下的角色获得的伤害加成额外提升1%，最多额外提升40%，持续16秒，安娜切换模态时，该效果提前结束。"
       ]
     },
     "3": {
@@ -657,9 +658,10 @@
     "6": {
       "name": "永夜狂欢",
       "desc": [
-        "安娜施放<span style=\"color:#ffd12f;\">共鸣技能·繁欲烬身</span>时，获得如下效果：8秒内，<span style=\"color:#ffd12f;\">普攻·黯月轮舞</span>和<span style=\"color:#ffd12f;\">共鸣技能·妄欲·月蚀</span>造成伤害时，暴击伤害提升300%，该效果每25秒可触发1次。",
+        "施放延奏技能并使下一个登场的角色获得<span style=\"color:#ffd12f;\">浴血</span>时，该角色全伤害加深25%，持续16秒。切换至其他角色时，该效果提前结束。",
         "每通过施放<span style=\"color:#ffd12f;\">共鸣技能·妄欲·月蚀</span>消耗1层<span style=\"color:#ffd12f;\"><u>嗜血</u></span>，使该技能伤害加成额外提升2%，施放该技能后移除此效果。",
-        "施放延奏技能并使下一个登场的角色获得<span style=\"color:#ffd12f;\">浴血</span>时，该角色全伤害加深25%，持续14秒。切换至其他角色时，该效果提前结束。"
+        "安娜施放<span style=\"color:#ffd12f;\">共鸣技能·繁欲烬身</span>时，获得强化效果，每25秒可触发1次：",
+        "强化效果持续8秒，持续期间内，<span style=\"color:#ffd12f;\">普攻·黯月轮舞</span>和<span style=\"color:#ffd12f;\">共鸣技能·妄欲·月蚀</span>造成的暴击伤害提升300%。"
       ]
     }
   },
@@ -667,9 +669,9 @@
     {
       "name": "延奏技能: 残香",
       "desc": [
-        "处于<span style=\"color:#ffd12f;\">共鸣模态·恒谐</span>时，下一个登场的角色全伤害加深15%，普攻伤害加深25%，持续14秒。",
+        "处于<span style=\"color:#ffd12f;\">共鸣模态·恒谐</span>时，下一个登场的角色全伤害加深15%，普攻伤害加深25%，持续16秒。",
         "切换至其他角色或安娜切换模态时，该效果提前结束。",
-        "处于<span style=\"color:#ffd12f;\">共鸣模态·震谐</span>时，下一个登场的角色全伤害加深15%，持续14秒。",
+        "处于<span style=\"color:#ffd12f;\">共鸣模态·震谐</span>时，下一个登场的角色全伤害加深15%，持续16秒。",
         "效果持续期间，该角色附加<span style=\"color:#ffd12f;\">【震谐·偏移】</span>后，该全伤害加深效果提升至40%。",
         "切换至其他角色或安娜切换模态时，该效果提前结束。"
       ]
@@ -677,29 +679,32 @@
     {
       "name": "谐度破坏: 裁妄作蕊",
       "desc": [
-        "目标<span style=\"color:#ffd12f;\">【偏谐值】</span>满时，安娜可对其施放<span style=\"color:#ffd12f;\"><u>【谐度破坏】</u></span>",
+        "目标<span style=\"color:#ffd12f;\">【偏谐值】</span>满时，安娜可对其施放<span style=\"color:#ffd12f;\"><u>【谐度破坏】</u></span>。",
         "处于<span style=\"color:#ffd12f;\">共鸣模态·恒谐</span>时，获得以下效果：",
         "·安娜拥有为目标附加<span style=\"color:#ffd12f;\"><u>【恒谐·偏移】</u></span>的能力。",
-        "·响应<span style=\"color:#ffd12f;\"><u>【恒谐·干涉】</u></span>：附近队伍中拥有响应<span style=\"color:#ffd12f;\"><u>【恒谐·干涉】</u></span>能力的角色对处于<span style=\"color:#ffd12f;\"><u>【恒谐·干涉】</u></span>状态下的目标造成伤害时，安娜将施放<span style=\"color:#ffd12f;\">恒谐响应·裁妄作蕊</span>，造成<span style=\"color:#ffd12f;\">【<u>恒谐伤害</u>】</span>，并移除1层<span style=\"color:#ffd12f;\"><u>【恒谐·干涉】</u></span>，同一目标每1秒仅可受到1次该伤害，响应<span style=\"color:#ffd12f;\"><u>【恒谐·干涉】</u></span>时造成的伤害无法响应<span style=\"color:#ffd12f;\"><u>【恒谐·干涉】</u></span>。",
+        "·安娜拥有响应<span style=\"color:#ffd12f;\"><u>【恒谐·干涉】</u></span>的能力。",
+        "·响应<span style=\"color:#ffd12f;\"><u>【恒谐·干涉】</u></span>：拥有响应<span style=\"color:#ffd12f;\"><u>【恒谐·干涉】</u></span>能力的角色对处于<span style=\"color:#ffd12f;\"><u>【恒谐·干涉】</u></span>状态下的目标造成伤害时，移除1层<span style=\"color:#ffd12f;\"><u>【恒谐·干涉】</u></span>，同一目标每1秒最多触发1次；",
+        "附近队伍中的角色通过此方式移除<span style=\"color:#ffd12f;\"><u>【恒谐·干涉】</u></span>时，安娜自身将施放<span style=\"color:#ffd12f;\">恒谐响应·裁妄作蕊</span>，造成<span style=\"color:#ffd12f;\">【<u>恒谐伤害</u>】</span>，响应<span style=\"color:#ffd12f;\"><u>【恒谐·干涉】</u></span>时造成的伤害无法移除<span style=\"color:#ffd12f;\"><u>【恒谐·干涉】</u></span>。",
         "处于<span style=\"color:#ffd12f;\">共鸣模态·震谐</span>时，获得以下效果：",
         "·安娜拥有为目标附加<span style=\"color:#ffd12f;\"><u>【震谐·偏移】</u></span>的能力。",
-        "·安娜拥有响应<span style=\"color:#ffd12f;\"><u>【震谐·干涉】</u></span>和<span style=\"color:#ffd12f;\"><u>【恒谐·干涉】</u></span>的能力。",
+        "·安娜拥有响应<span style=\"color:#ffd12f;\"><u>【震谐·干涉】</u></span>的能力。",
         "响应<span style=\"color:#ffd12f;\"><u>【震谐·干涉】</u></span>：队伍中的角色对目标造成<span style=\"color:#ffd12f;\"><u>【谐度破坏】</u></span>伤害并使其进入<span style=\"color:#ffd12f;\"><u>【震谐·干涉】</u></span>状态时，安娜将施放<span style=\"color:#ffd12f;\">震谐响应·裁妄作蕊</span>，同一目标每8秒仅可受到1次该伤害。"
       ]
     },
     {
       "name": "生花",
       "desc": [
-        "施放<span style=\"color:#ffd12f;\">共鸣解放·吻以月色</span>时:",
-        "·若处于<span style=\"color:#ffd12f;\">瑰染银棘</span>形态下，8秒内首次进入<span style=\"color:#ffd12f;\">赤月魅影</span>形态时，谐度破坏增幅提升40点，持续30秒。普攻伤害加成提升40%，持续8秒，切换至其他角色时，该效果提前结束。",
-        "·若处于<span style=\"color:#ffd12f;\">赤月魅影</span>形态下，谐度破坏增幅提升40点，持续30秒。普攻伤害加成提升40%，持续8秒，切换至其他角色时，该效果提前结束。"
+        "施放<span style=\"color:#ffd12f;\">共鸣解放·吻以月色</span>时：",
+        "·若处于<span style=\"color:#ffd12f;\">瑰染银棘</span>形态期间，8秒内首次进入<span style=\"color:#ffd12f;\">赤月魅影</span>形态时，谐度破坏增幅提升40点，持续30秒。普攻伤害加成提升40%，持续8秒，切换至其他角色时，该效果提前结束。",
+        "·若处于<span style=\"color:#ffd12f;\">赤月魅影</span>形态期间，谐度破坏增幅提升40点，持续30秒。普攻伤害加成提升40%，持续8秒，切换至其他角色时，该效果提前结束。",
+        "·以上两种方式获得的增益效果不可叠加。"
       ]
     },
     {
       "name": "初拥",
       "desc": [
         "施放<span style=\"color:#ffd12f;\">共鸣解放·吻以月色</span>后，回复自身3000点固定生命值。施放<span style=\"color:#ffd12f;\">共鸣技能·繁欲烬身</span>后，回复自身2000点固定生命值，每25秒可触发1次。",
-        "<span style=\"color:#ffd12f;\">赤月魅影</span>期间，<span style=\"color:#ffd12f;\">【<u>血狂</u>】</span>大于0时，安娜受到致死伤害时，此次伤害不会使其倒下，并回复自身生命上限30%的生命值，冷却时间20分钟。"
+        "<span style=\"color:#ffd12f;\">赤月魅影</span>形态期间，<span style=\"color:#ffd12f;\">【<u>血狂</u>】</span>大于等于20点时，安娜受到致死伤害时，此次伤害不会使其倒下，并回复自身生命上限30%的生命值，冷却时间20分钟。"
       ]
     }
   ],
@@ -707,13 +712,145 @@
     {
       "name": "频谱检验报告",
       "desc": [
-        "未知"
+        "「嗜血症研究阶段性汇报」",
+        "█月██日：",
+        "经过十三小时手术，实验圆满成功。试验品原有的共鸣能力已被重构，并成功诱导该试验品向「智慧生物情绪实体化」转化。该试验品为基于嗜血症逆向研究所催生的第一例人工诱导型共鸣者，具有极高的研究价值。",
+        "█月█日：",
+        "试验品未能完全复刻样本「蓓露」的共鸣能力，但表现出衍生性功能：具备对人类欲望谱系的观测能力，并可进行有限程度的干预与覆盖。推测该效果仅为试验品共鸣能力的表层表现，试验品具备进一步开发潜力。执行后续手术，或可实现对样本共鸣能力的逆向解析。",
+        "█月██日：",
+        "…该死，实验记录为什么不见了？刚刚发生了什么？为什么我的记忆有一段空白？算了，不去想了。总之，试验品数据反馈良好：她已经熟练掌握将「欲望」覆写为有形实体的操控能力。在遏制嗜血症的状态下，她能力的影响半径为五十米，鉴于其尚处开发阶段，预期上限或可延伸至数百米。真好奇她之后会演变成何种形态……好奇？我为什么会产生这种情绪？",
+        "██月█日：",
+        "记忆的缺失变得愈加频繁。好消息，我们现在已经确定她的能力符合预期，可以不受「衰退」权能的影响；坏消息，试验品在有意开发她的能力，通过自我操作恢复了那些我们抹除的记忆。我们渐渐有些控制不了她了。不过没关系，我们定制的共鸣者监管装置下周就能到，到那时，我们就能定向控制住她对能力的使用……这些荆棘从哪来的？收容单元内的试验品？可她明明还被关着……不对，这荆棘……是从我身上长出来的？！",
+        "<i>██月█日，试验品逃跑，实验中断。实验记录已被灰岭-普罗梅斯动力封存。</i>"
       ]
     },
     {
       "name": "超频诊断报告",
       "desc": [
-        "未知"
+        "受试样本拉贝尔波形检测图呈椭圆形波动，时域表示稳定，未见任何异常波动倾向。检测结果判断为正常阶段。",
+        "诊断结果：超频临界值正常，稳定性高，暂无<u>超频</u>风险。",
+        "存在过往超频史，最高等级：轻。",
+        "暂无需心理辅导。",
+        "<i>“别看了，这份报告是我伪造的……理由？自然是为了不暴露身份。没办法，谁让旧伊甸的老板必须是张白纸呢？”</i>"
+      ]
+    },
+    {
+      "name": "玻璃瓶中的战争",
+      "desc": [
+        "“无齿镊。”",
+        "“是。”",
+        "“止血钳。”",
+        "“是。”",
+        "“病人的状态趋于稳定……辛苦大家了。”",
+        "在护士的帮助下安娜摘下手套，靠在手术室外的墙角一边咀嚼着压缩饼干，一边翻着手里的病历。尽管被称为第五战区最优秀的医生，但安娜只是个刚刚毕业的新人医师。因为战争突然爆发，她匆忙奔赴了战场。眼下使用的这些治疗手法，全都是她在实战中一点点摸索、总结得来的。",
+        "“止痛药……上周就已经用光了。酒精……”",
+        "“安娜医师……”",
+        "“怎么了？”",
+        "“四号床的病人……今天早上……”",
+        "少女的话被泪水噎住，到最后只余下细碎的啜泣。安娜想说些什么，但最终还是将话咽了回去，默默地抱着她，抚摸她的头发予以安慰。",
+        "“我……我知道……我们已经做了能做的一切……”",
+        "“你已经做得很好了。”",
+        "“但、但是……”",
+        "“不管怎样努力，我们能救的人终归有限。”",
+        "“既然如此，那就在力所能及的范围内做到最好，去拯救每一个我们所能触及的生命。”",
+        "“对于那些无法拯救的人……我会永远记住他们。”",
+        "“安娜医师，十五号床的病人已经抵达手术室……”",
+        "“好，我这就过去……抱歉，失陪了。”",
+        "随着炮火声响起，安娜深吸一口气，扎起头发，戴上手套和口罩来到无影灯下——属于她的战争，现在才刚刚开始。"
+      ]
+    },
+    {
+      "name": "太阳照常升起",
+      "desc": [
+        "“别忘了下周来复查。”",
+        "“好~”",
+        "“安娜阿姨，下周见~”",
+        "“说了多少次，要叫我姐姐……”",
+        "安娜摘下手套，擦去额头上的汗珠，轻声抱怨。她捞起桌上沾着泥沙和血污的诊疗费，在围裙上擦了擦，随手丢到一旁的玻璃瓶中——这样的日常，她已经重复了三年。",
+        "离开军事法庭的那天，安娜不知道自己该去往何处。父母、亲友、梦想……她所珍视的一切，都随着逆相黑石导弹的爆炸化为尘埃。当战地医师这个身份从她身上剥离时，剩下的，就只有一具空荡荡的躯壳——如果没有与德克尔夫妇相遇，安娜的人生可能会停在那个午后。但现在的她已经是无法地带一家小诊所的医师，尽管收入微薄，但能重拾起一度被自己放弃的梦想倒也不坏。",
+        "想到这，她伸了个懒腰，取下耳后别着的钢笔，认真地在诊疗手册上记录病历。突然间，熟悉的眩晕袭来，她略一踉跄，看着眼前的文字变得扭曲，成了某种她难以理解的形状。",
+        "“嗜血症又犯了吗……”",
+        "安娜喃喃道，强忍着疼痛关上诊所的门，里里外外上了三层锁后才回到里屋。每当嗜血症发作，对血液的本能渴望便会碾碎安娜的理智，让她成为渴求杀戮的野兽……虽然安娜一直在对其进行研究，但始终无法找到有效的治疗手段。不过相较第一次犯病时，如今的安娜已经有了充足的经验。她熟练地从床下拿出铁链，将自己牢牢捆在手术台上，以此阻止自己外出伤人。这样的方法虽然老旧，但意外有效，至于副作用……她摇了摇头，努力不去想这些。她忍着体内的躁动，强撑起精神，看向一旁的黑色花朵。",
+        "“那么，晚安。”",
+        "当安娜再度恢复意识时，阳光已透过天花板上的缝隙漏了进来，轻挠着她的鼻尖。",
+        "“得找个机会把洞给补了啊……”",
+        "安娜嘟囔了一句，解开束缚来到镜前，认真观察起自己的模样。锁链虽然已经取下，但那些勒痕仍如荆棘般在她白皙的肌肤上层层绽放。她伸手轻触其中一道最深的勒痕，感受着伤口传来的阵阵疼痛，感受着她还活着的喜悦。",
+        "熟悉的、有节奏的敲门声打断了她的思绪，安娜抬头看了眼墙上的壁钟，这才想起今天是和德克尔夫妇约好去义诊的日子。",
+        "她叹了口气，匆匆将那些锁链藏到他们不会注意到的地方。尽管疼痛未消，但安娜依然收拾好了工具，打开门扉走向她的日常。",
+        "毕竟……今天的太阳依然照常升起。"
+      ]
+    },
+    {
+      "name": "以身入局",
+      "desc": [
+        "“抱歉……我也没想到那场手术是灰岭能源设下的陷阱……”",
+        "“好啦，事情都过去那么久了。你看，我这不是完好无损地回来了吗？”",
+        "安娜注意到珀琵·德克尔的视线中流露出的自责，于是把衣袖往下拉了又拉，想借此遮住身上那些尚未消退的针眼。",
+        "“虽然与预想的结果不同，但嗜血症的确在某种程度上得到了抑制……”",
+        "“可是……”",
+        "眼见对方仍耿耿于怀，安娜叹了口气，趁拥抱珀琵的时候，悄无声息地将她身上绽放的花朵摘落、吸收。",
+        "“这就是担忧的味道吗……唉，还好没有把我和联邦政府交易的事告诉你，否则你身上的花，尝起来怕是会比现在苦涩数倍。”",
+        "“什么？”",
+        "“没什么。”",
+        "安娜打了个响指，通过共鸣能力让珀琵忘记了她们刚才的对话。",
+        "“唔……我们刚刚聊到哪了？”",
+        "“聊到……关闭诊所的事。”",
+        "“欸？”",
+        "出于对老友的了解，安娜先一步用眼神暗示对方坐下，拿起一旁的咖啡壶为两人各倒了一杯。",
+        "“我打算把诊所关了，搬去旧伊甸，协助他们重建这座水下娱乐中枢。”",
+        "“出发的时间暂定在三个月之后。这三个月里我会把一切事务安排妥当，等正式下水后，再见面恐怕就要等上一年了。”",
+        "安娜轻抿一口咖啡，试图以此遮掩自己这半真半假的言语。",
+        "“为什么那么突然……”",
+        "“那里的废楼区空着太浪费了。如果能利用起来，或许可以为那些想要离开新联邦的人提供庇护……这对你们执花而言，也是好事吧？”",
+        "“可那不是很危险吗？”",
+        "“没关系，他们不敢对我怎么样。”",
+        "安娜伸出手。那些荆棘仿若游蛇，随着她的每一次呼吸，蜿蜒攀附上她的肌肤。",
+        "“有这份力量在，他们不敢对我怎么样。”",
+        "“……”",
+        "诡异的沉默横亘在二人中间。安娜数次想要开口，但最后还是选择了逃避。",
+        "“……我还有些事想先去趟原爆点，回见。”",
+        "珀琵还想说些什么，可当她回身时，安娜的身影已经消失不见，唯剩玫瑰的芬芳在风中飘荡。"
+      ]
+    },
+    {
+      "name": "明日之前，先坠入黑暗",
+      "desc": [
+        "命运仿佛对安娜开了个恶毒的玩笑。当她耗尽心力终于登上旧伊甸的王座，蓦然回首——那些她拼尽全力想要庇护的人，终究还是被这个国家夺走了。",
+        "在德克尔夫妇死讯传来的第二天，联邦政府发布搜捕命令，誓要找出所有与<u>黑海岸</u>有关的人，以暴力和牢狱折断他们心中那抹脆弱的正义。为阻止身边的人受到牵连，安娜立刻联络了拉比卢和维里奈：前者拒绝了她的帮助，以复仇为由组建起鹰派淘金客，向联邦政府发起反抗；而后者尚在茫然中，安娜只得在仓促之间替她做了选择——为她伪造虚假身份，将其编入先行公约的探索小队，催她匆匆离境。",
+        "直到这一切处理完毕，安娜才终于有时间整理自己的情绪，去寻找二位友人的下落。但——被联邦政府包装成意外的死亡，又怎会留下任何痕迹？即使安娜穷尽一切手段，最终找到的，也不过是山谷间两朵被鲜血浸染的黑花。",
+        "“安娜老板，接下来我们该怎么办？”",
+        "“尽可能抹除德克尔夫妇在新联邦留下的痕迹。若有寡头阻拦，告诉我，我会亲自解决。”",
+        "“联邦政府短时间内不会放弃搜查，葬礼不宜声张。等遗物清理完毕，把他们埋在……”",
+        "安娜一时语塞，这才想起那么多年来自己从未问过他们的故乡。",
+        "“……安娜老板？”",
+        "“把他们埋在无法地带吧。我知道那边有个废弃的诊所，诊所后面有片墓园……”",
+        "“那很安静。”",
+        "葬礼结束后，安娜支开他人，独自在坟前哭了很久。",
+        "她从未如此憎恨这个国家——可这份恨意，又能改变什么？纵使她已成为新联邦的水下女王，与三大寡头抗衡也仍无异于以卵击石——更何况，现在的她已经有了太多的软肋。可如果就此放弃抵抗，相似的悲剧还会不断上演。",
+        "那么，安娜面前便只剩一条路：既然无法改变这黑暗，那就先成为黑暗的一部分。利用那些她曾不屑一顾的手段，攫取足以翻盘的权力。",
+        "直到真正的黎明降临，她都将蛰伏于深渊，静静等待破晓。"
+      ]
+    },
+    {
+      "name": "新的约定",
+      "desc": [
+        "“干杯。”",
+        "安娜朝着空气举起酒瓶，将那瓶名为空包弹的佳酿缓缓倒入夜色。随着她的轻声叹息，琥珀色的佳酿逐渐漂向远方，缓缓融入旧伊甸外深邃的海水。",
+        "“很久以前，我曾和沙多里斯他们约定：等战争结束，和平到来，我们就随便找个酒馆聚在一起，聊聊家常，为联邦的明天干杯。”",
+        "“……到头来，我们都食言了。”",
+        "苦笑过后，她拿起另一杯佳酿，面朝栏杆，任凭人造的海风拂过她的脸庞。烟花恰好在旧伊甸上空绽放，金红色的光斑落在她半满的杯中，将琥珀色的液体镀上一层暖光。下方的人群爆发出一阵欢呼。当夜色重新变暗，惊叹声渐息，他们重新举杯，坠入那场永不停歇的醉梦。",
+        "安娜冷漠地注视着这一切——人世间的悲欢被这层薄薄的泡沫隔开，喜悦在内，悲伤在外。",
+        "“看吧，这就是旧伊甸，这就是新联邦。”",
+        "她自嘲地笑了笑，指尖无意识地摩挲着香槟杯的杯沿。",
+        "“或许我和沙多里斯他们多年的反抗，对这个国家而言不过是朵转瞬即逝的烟花。”",
+        "“新联邦的人会惊叹，会鼓掌，可当最后的火星坠入海里，一切便会恢复原样。”",
+        "“但即使这样，我也想要绚烂一次。”",
+        "“……理由？”",
+        "安娜将杯中的液体一饮而尽。",
+        "“大概是因为我在黑暗里待得太久了吧。”",
+        "“等新联邦迎来黎明的时候，要一起喝一杯吗？”",
+        "冰块的碰撞虽遮掩了话语，但安娜还是从{TA}的脸上得到了她想要的答案。",
+        "“……好啊，我很期待。”"
       ]
     }
   ]
